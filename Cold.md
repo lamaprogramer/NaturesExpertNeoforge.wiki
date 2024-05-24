@@ -1,1 +1,0 @@
-Everything that can be found in cold regions.
