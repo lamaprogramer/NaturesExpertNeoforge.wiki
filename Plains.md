@@ -1,1 +1,0 @@
-Everything that can be found in plains and flat, open areas.
