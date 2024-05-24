@@ -7,7 +7,7 @@
 
 # Description
 
-### Here, you can find detailed information on the different flowers, biomes, and recipes added by this mod!
+Here, you can find detailed information on the different flowers, biomes, and recipes added by this mod!
 
 <br>
 
