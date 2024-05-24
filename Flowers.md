@@ -1,1 +1,9 @@
-temp
+# Plains
+
+# Forest
+
+# Jungle
+
+# Savanna
+
+# Dry
