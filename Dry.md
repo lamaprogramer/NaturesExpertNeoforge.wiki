@@ -1,0 +1,1 @@
+Everything found in dry regions such as deserts and badlands.
