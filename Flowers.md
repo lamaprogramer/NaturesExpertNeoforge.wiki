@@ -278,6 +278,16 @@
   </ul>
 </div>
 
+<div>
+  <h2>Savanna Blazing Star</h2>
+  <p>A small plant with ball-shaped flowers.</p>
+  <ul>
+    <li><strong>Colors:</strong> purple</li>
+    <br>
+    <li><strong>Family:</strong> Asteraceae</li>
+  </ul>
+</div>
+
 # **Dry**
 
 <div>
