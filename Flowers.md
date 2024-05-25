@@ -1,4 +1,4 @@
-# Snowy
+# **Snowy**
 
 <div>
   <h2>Anemone</h2>
@@ -50,7 +50,7 @@
   </ul>
 </div>
 
-# Plains
+# **Plains**
 
 <div>
   <h2>Astilbe</h2>
@@ -132,10 +132,60 @@
   </ul>
 </div>
 
-# Forest
+# **Forest**
 
-# Jungle
+# **Jungle**
 
-# Savanna
+# **Savanna**
 
-# Dry
+<div>
+  <h2>Bird Of Paradise</h2>
+  <p>A flower with long, pointy petals facing upward, giving the appearance of a bird.</p>
+  <ul>
+    <li><strong>Colors:</strong> (orange and blue)</li>
+    <br>
+    <li><strong>Family:</strong> Paradisaeidae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Great Blue Lobelia</h2>
+  <p>A plant with a long stem, topped with small flowers.</p>
+  <ul>
+    <li><strong>Colors:</strong> blue-purple</li>
+    <br>
+    <li><strong>Family:</strong> Campanulaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Heath Aster</h2>
+  <p>A bush of small flowers.</p>
+  <ul>
+    <li><strong>Colors:</strong> (white and yellow)</li>
+    <br>
+    <li><strong>Family:</strong> Asteraceae</li>
+  </ul>
+</div>
+
+# **Dry**
+
+<div>
+  <h2>Barrel Cactus</h2>
+  <p>A small, round cactus.</p>
+  <ul>
+    <li><strong>Colors:</strong> green</li>
+    <br>
+    <li><strong>Family:</strong> Asteraceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Brittlebush</h2>
+  <p>A bush with silver leaves, and multiple small flowers.</p>
+  <ul>
+    <li><strong>Colors:</strong> yellow</li>
+    <br>
+    <li><strong>Family:</strong> Asteraceae</li>
+  </ul>
+</div>
