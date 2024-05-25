@@ -134,7 +134,117 @@
 
 # **Forest**
 
+<div>
+  <h2>Amaryllis</h2>
+  <p>A flower with three large petals, and three smaller ones on top.</p>
+  <ul>
+    <li><strong>Colors:</strong> red</li>
+    <br>
+    <li><strong>Family:</strong> Amaryllidaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Bearded Iris</h2>
+  <p>A flower with multiple frilly petals, with 2-3 hanging down at the base.</p>
+  <ul>
+    <li><strong>Colors:</strong> red, orange, yellow, blue, light blue, purple, pink, white, or black</li>
+    <br>
+    <li><strong>Family:</strong> Iridaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Calla Lily</h2>
+  <p>A small, funnel-shaped flower.</p>
+  <ul>
+    <li><strong>Colors:</strong> white</li>
+    <br>
+    <li><strong>Family:</strong> Arums</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Carnation</h2>
+  <p>A small, frilly flower.</p>
+  <ul>
+    <li><strong>Colors:</strong> pink</li>
+    <br>
+    <li><strong>Family:</strong> Caryophyllaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Fireweed</h2>
+  <p>A tall, grass-like plant topped with many small flowers.</p>
+  <ul>
+    <li><strong>Colors:</strong> pink</li>
+    <br>
+    <li><strong>Family:</strong> Onagraceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Rhododendron Bush</h2>
+  <p>A bush with many ball-shaped flowers.</p>
+  <ul>
+    <li><strong>Colors:</strong> red, orange, yellow, purple, pink, or white</li>
+    <br>
+    <li><strong>Family:</strong> Ericaceae</li>
+  </ul>
+</div>
+
 # **Jungle**
+
+<div>
+  <h2>Bromeliad</h2>
+  <p>A flower with multiple layers of long, spike-shaped petals, giving it a pine-cone-like appearance.</p>
+  <ul>
+    <li><strong>Colors:</strong> red, orange, or yellow</li>
+    <br>
+    <li><strong>Family:</strong> Bromeliaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Clivia</h2>
+  <p>A plant with multiple small flowers packed into a ball-shaped area.</p>
+  <ul>
+    <li><strong>Colors:</strong> red, orange, or yellow</li>
+    <br>
+    <li><strong>Family:</strong> Amaryllidaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Heliconia Stricta</h2>
+  <p>A plant with pointy, cup-like flowers alternating side to side.</p>
+  <ul>
+    <li><strong>Colors:</strong> red-orange</li>
+    <br>
+    <li><strong>Family:</strong> Heliconiaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Hibiscus</h2>
+  <p>A flower with five large petals, and a long stalk protruding out the center.</p>
+  <ul>
+    <li><strong>Colors:</strong> red, orange, yellow, or pink</li>
+    <br>
+    <li><strong>Family:</strong> Malvaceae</li>
+  </ul>
+</div>
+
+<div>
+  <h2>Protea</h2>
+  <p>A flower with small, pointy petals facing upward, with a white, dome-shaped center.</p>
+  <ul>
+    <li><strong>Colors:</strong> red, orange, or yellow</li>
+    <br>
+    <li><strong>Family:</strong> Proteaceae</li>
+  </ul>
+</div>
 
 # **Savanna**
 
