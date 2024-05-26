@@ -9,17 +9,17 @@
 # Sections
 ## Flowers
 
-- ### Cold
+- ### [Snowy](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Flowers#snowy)
 
-- ### Plains
+- ### [Plains](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Flowers#plains)
 
-- ### Forest
+- ### [Forest](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Flowers#forest)
 
-- ### Jungle
+- ### [Jungle](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Flowers#jungle)
 
-- ### Savanna
+- ### [Savanna](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Flowers#savanna)
 
-- ### Dry
+- ### [Dry](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Flowers#dry)
 
 ## Biomes
 
