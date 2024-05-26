@@ -23,6 +23,7 @@
 
 ## Biomes
 
-- ### Shamrock Fields
+- ### [Shamrock Fields](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Biomes#shamrock-field)
 
-- ### Flower Fields
+- ### [Flower Fields](https://github.com/lamaprogramer/NaturesExpertNeoforge/wiki/Biomes#flower-field)
+
