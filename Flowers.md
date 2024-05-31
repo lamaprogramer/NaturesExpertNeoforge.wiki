@@ -56,7 +56,7 @@
   <h2>Astilbe</h2>
   <p>A pointy, tree-like bush, with stems lined with tiny flowers.</p>
   <ul>
-    <li><strong>Colors:</strong> white</li>
+    <li><strong>Colors:</strong> red, purple, pink, or white</li>
     <br>
     <li><strong>Family:</strong> Saxifrages</li>
   </ul>
